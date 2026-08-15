@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Soham Kshirsagar | Projects & Technical Work</title>
+  <meta name="description" content="Technical projects and analytics dashboards by Soham Kshirsagar — Data Analytics, SQL, Python, Java, TiDB Cloud, Tableau.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <!-- Navigation Bar with Hamburger Menu -->
+  <header class="nav-wrap">
+    <nav class="nav">
+      <a class="brand" href="index.html">
+        <img src="profile.jpg" alt="Soham Kshirsagar" class="brand-avatar-mini">
+        <b>Soham Kshirsagar</b>
+      </a>
+
+      <!-- Desktop Links -->
+      <div class="nav-desktop-links">
+        <a href="index.html">← Back to Home</a>
+        <a class="resume-link" href="resume.html">Resume ↗</a>
+      </div>
+
+      <!-- Controls: Theme Toggle & Hamburger Button -->
+      <div class="nav-right-controls">
+        <button id="themeToggle" class="theme-btn" aria-label="Toggle theme">◐</button>
+        <button id="hamburgerBtn" class="hamburger-btn" aria-label="Toggle navigation menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Slide-out Drawer Navigation -->
+  <div id="drawerBackdrop" class="menu-drawer-backdrop"></div>
+  <div id="menuDrawer" class="menu-drawer">
+    <div class="drawer-links">
+      <a href="index.html">Home <span>→</span></a>
+      <a href="index.html#about">About Me <span>→</span></a>
+      <a href="index.html#skills">Technical Skills <span>→</span></a>
+      <a href="projects.html" style="color: var(--accent-cyan);">Featured Projects <span>↗</span></a>
+      <a href="index.html#certifications">Certifications <span>→</span></a>
+      <a href="index.html#contact">Contact <span>→</span></a>
+      <a href="resume.html">Resume (PDF) <span>↗</span></a>
+    </div>
+    <div class="drawer-footer">
+      <div class="drawer-theme-toggle" id="drawerThemeToggle">
+        <span>Toggle Theme (Dark / Light)</span>
+        <span>◐</span>
+      </div>
+      <div style="font-size: 11px; color: var(--text-muted);">Soham Kshirsagar · Pune, India</div>
+    </div>
+  </div>
+
+  <main class="projects-page-container">
+    <div class="projects-page-header reveal">
+      <div class="eyebrow">PORTFOLIO SHOWCASE</div>
+      <h1>Featured Projects & Work</h1>
+      <p>A collection of applications, distributed database systems, and interactive business intelligence dashboards built by Soham Kshirsagar.</p>
+    </div>
+
+    <div class="project-grid">
+      <!-- Project 1: Anonymous Community -->
+      <article class="project-card reveal" data-project="community">
+        <div class="project-card-header">
+          <div class="project-meta">
+            <span class="project-category">Full-Stack & Cloud Database</span>
+            <span class="project-number">01</span>
+          </div>
+          <h2>Anonymous Community Problem Solving Platform</h2>
+        </div>
+        <div class="project-body">
+          <p>An anonymous platform empowering community members to post, discuss, and track local problems and resolutions without fear of bias or social friction.</p>
+          <ul class="project-bullets">
+            <li>Integrated <strong>TiDB Cloud</strong> with optimized SQL queries and transactional CRUD operations.</li>
+            <li>Configured secure cloud database connectivity for reliable multi-user data storage and retrieval.</li>
+            <li>Built responsive frontend dashboards with interactive problem tracking workflows.</li>
+          </ul>
+          <div class="project-tags">
+            <span>Java</span>
+            <span>JavaScript</span>
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>TiDB Cloud</span>
+            <span>MySQL / SQL</span>
+          </div>
+          <div class="project-actions">
+            <button class="detail-btn">View Deep Dive ↗</button>
+            <a href="https://github.com/kshirsagarsoham95-hub" target="_blank" rel="noreferrer" id="projPageLinkCommunity">View Code / Repository ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 2: Factory Performance Dashboard -->
+      <article class="project-card reveal" data-project="factory">
+        <div class="project-card-header">
+          <div class="project-meta">
+            <span class="project-category">Data Analytics & Business Intelligence</span>
+            <span class="project-number">02</span>
+          </div>
+          <h2>Factory Performance & Equality Analysis Dashboard</h2>
+        </div>
+        <div class="project-body">
+          <p>An interactive analytical dashboard engineered to track manufacturing line downtimes, isolate root cause machine failures, and evaluate workforce equality distribution.</p>
+          <ul class="project-bullets">
+            <li>Identified critical downtime patterns and key machine failure points using data visualization.</li>
+            <li>Classified workforce data into Fair, Unfair, and Highly Discriminative categories to provide actionable operational insights.</li>
+            <li>Implemented dynamic KPI controls and calculated fields for multi-factor performance assessment.</li>
+          </ul>
+          <div class="project-tags">
+            <span>Tableau Desktop</span>
+            <span>Microsoft Excel</span>
+            <span>Data Modeling</span>
+            <span>Downtime Analytics</span>
+          </div>
+          <div class="project-actions">
+            <button class="detail-btn">View Deep Dive ↗</button>
+            <a href="https://github.com/kshirsagarsoham95-hub" target="_blank" rel="noreferrer" id="projPageLinkFactory">View Dashboard / Code ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 3: Academic Decision Engine -->
+      <article class="project-card reveal" data-project="decision">
+        <div class="project-card-header">
+          <div class="project-meta">
+            <span class="project-category">Java & Relational Databases</span>
+            <span class="project-number">03</span>
+          </div>
+          <h2>Academic Decision Engine</h2>
+        </div>
+        <div class="project-body">
+          <p>A desktop application created to evaluate student academic risk using attendance ratios, internal marks, and backlog markers.</p>
+          <ul class="project-bullets">
+            <li>Implemented CRUD operations using JDBC and MySQL for structured academic record management.</li>
+            <li>Applied rule-based evaluation logic to categorize student risk and generate diagnostic mentorship reports.</li>
+            <li>Engineered an intuitive Java Swing GUI for academic administrative workflows.</li>
+          </ul>
+          <div class="project-tags">
+            <span>Java</span>
+            <span>Java Swing</span>
+            <span>JDBC</span>
+            <span>MySQL</span>
+            <span>Rule Engine</span>
+          </div>
+          <div class="project-actions">
+            <button class="detail-btn">View Deep Dive ↗</button>
+            <a href="https://github.com/kshirsagarsoham95-hub/Academic_Decision_Engine" target="_blank" rel="noreferrer" id="projPageLinkDecision">View Code / Repository ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 4: TaskSync -->
+      <article class="project-card reveal" data-project="tasksync">
+        <div class="project-card-header">
+          <div class="project-meta">
+            <span class="project-category">Interactive Web Application</span>
+            <span class="project-number">04</span>
+          </div>
+          <h2>TaskSync Workflow & Productivity Suite</h2>
+        </div>
+        <div class="project-body">
+          <p>A full-scale productivity and task management suite featuring Kanban workflows, Gantt timeline tracking, and multi-tenant data isolation.</p>
+          <ul class="project-bullets">
+            <li>Engineered an interactive Kanban interface with deadline tracking and user-isolated task boards.</li>
+            <li>Integrated Gantt timeline visualization and focus timer modules for agile daily workflows.</li>
+            <li>Built with clean modular JavaScript and responsive modern UI components.</li>
+          </ul>
+          <div class="project-tags">
+            <span>JavaScript</span>
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>Node.js</span>
+            <span>Kanban UI</span>
+          </div>
+          <div class="project-actions">
+            <button class="detail-btn">View Deep Dive ↗</button>
+            <a href="https://github.com/kshirsagarsoham95-hub/TaskSync" target="_blank" rel="noreferrer" id="projPageLinkTasksync">View Code / Repository ↗</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <div><b>SK</b> · Soham Kshirsagar — Pune, Maharashtra</div>
+    <div>© <span id="year"></span> All rights reserved.</div>
+  </footer>
+
+  <!-- PROJECT DEEP DIVE MODAL -->
+  <div class="modal" id="projectModal" aria-hidden="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-card">
+      <button class="modal-close" aria-label="Close modal">×</button>
+      <span class="modal-kicker" id="modalKicker"></span>
+      <h2 id="modalTitle"></h2>
+      <p id="modalDescription"></p>
+      <div class="modal-columns">
+        <div>
+          <small>TECHNOLOGIES & TOOLS</small>
+          <div id="modalTags" class="tags"></div>
+        </div>
+        <div>
+          <small>PROJECT OVERVIEW</small>
+          <p id="modalOverview"></p>
+        </div>
+      </div>
+      <a id="modalGithub" class="btn btn-primary" target="_blank" rel="noreferrer">View on GitHub ↗</a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

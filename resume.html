@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Soham Kshirsagar | Resume</title>
+  <meta name="description" content="Resume of Soham Kshirsagar — Computer Engineering undergraduate, Data Analytics & Software Engineering.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <!-- Navigation Bar with Hamburger Menu -->
+  <header class="nav-wrap">
+    <nav class="nav">
+      <a class="brand" href="index.html">
+        <img src="profile.jpg" alt="Soham Kshirsagar" class="brand-avatar-mini">
+        <b>Soham Kshirsagar</b>
+      </a>
+
+      <div class="nav-desktop-links">
+        <a href="index.html">← Back to Portfolio</a>
+        <a href="projects.html">Projects ↗</a>
+      </div>
+
+      <div class="nav-right-controls">
+        <button id="themeToggle" class="theme-btn" aria-label="Toggle theme">◐</button>
+        <button id="hamburgerBtn" class="hamburger-btn" aria-label="Toggle navigation menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Slide-out Drawer Navigation -->
+  <div id="drawerBackdrop" class="menu-drawer-backdrop"></div>
+  <div id="menuDrawer" class="menu-drawer">
+    <div class="drawer-links">
+      <a href="index.html">Home <span>→</span></a>
+      <a href="index.html#about">About Me <span>→</span></a>
+      <a href="index.html#skills">Technical Skills <span>→</span></a>
+      <a href="projects.html">Featured Projects <span>↗</span></a>
+      <a href="index.html#certifications">Certifications <span>→</span></a>
+      <a href="index.html#contact">Contact <span>→</span></a>
+      <a href="resume.html" style="color: var(--accent-cyan);">Resume (PDF) <span>↗</span></a>
+    </div>
+    <div class="drawer-footer">
+      <div class="drawer-theme-toggle" id="drawerThemeToggle">
+        <span>Toggle Theme (Dark / Light)</span>
+        <span>◐</span>
+      </div>
+      <div style="font-size: 11px; color: var(--text-muted);">Soham Kshirsagar · Pune, India</div>
+    </div>
+  </div>
+
+  <main class="resume-container">
+    <!-- Action Controls -->
+    <div class="view-toggle-bar">
+      <div class="view-modes">
+        <button id="modeDoc" class="mode-btn active" onclick="setResumeMode('doc')">📑 Document View</button>
+        <button id="modeText" class="mode-btn" onclick="setResumeMode('text')">📄 ATS Interactive View</button>
+      </div>
+
+      <div class="resume-action-btns">
+        <a href="Soham_Kshirsagar_Resume.pdf" download="Soham_Kshirsagar_Resume.pdf" class="btn btn-primary">
+          <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+          Download PDF Resume
+        </a>
+        <a href="Soham_Kshirsagar_Resume.pdf" target="_blank" class="btn btn-ghost">
+          <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
+          Open in New Tab
+        </a>
+        <button class="btn btn-ghost" onclick="window.print()">
+          <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M6 14h12v8H6z"/></svg>
+          Print / Export
+        </button>
+      </div>
+    </div>
+
+    <!-- 1. Document / High-Res Resume View -->
+    <div id="docViewWrap" class="resume-main-card">
+      <img src="Soham_Kshirsagar Resume Data Analyst Final_page-0001.jpg" alt="Soham Kshirsagar Official Resume" class="resume-image-render">
+    </div>
+
+    <!-- 2. ATS-Friendly Interactive Paper Sheet (Also used for clean print/export) -->
+    <div id="textViewWrap" class="resume-paper" style="display: none;">
+      <div class="paper-header">
+        <h1>Soham Kshirsagar</h1>
+        <div class="paper-contact">
+          <span>📍 Pune, Maharashtra</span>
+          <span>✉️ <a href="mailto:kshirsagarsoham95@gmail.com">kshirsagarsoham95@gmail.com</a></span>
+          <span>🐙 <a href="https://github.com/kshirsagarsoham95-hub" target="_blank" rel="noreferrer">github.com/kshirsagarsoham95-hub</a></span>
+          <span>💼 <a href="https://linkedin.com/in/soham-kshirsagar" target="_blank" rel="noreferrer">linkedin.com/in/soham-kshirsagar</a></span>
+        </div>
+      </div>
+
+      <p class="paper-summary">
+        Computer Engineering undergraduate with hands-on experience in SQL, Python, Microsoft Excel, Power BI, Tableau, and Java. Passionate about data analytics, visualization, and solving real-world business problems.
+      </p>
+
+      <section class="paper-section">
+        <h2>Education</h2>
+        <div class="paper-item">
+          <div class="paper-item-top">
+            <h3>Bachelor of Technology (B.Tech) in Computer Engineering</h3>
+            <span>Sept/2024 – Present</span>
+          </div>
+          <div class="paper-sub">AISSMS Institute of Information Technology</div>
+          <div class="paper-meta-badge">CGPA: 8.14 &nbsp;|&nbsp; Expected Graduation: 2028</div>
+        </div>
+      </section>
+
+      <section class="paper-section">
+        <h2>Technical Skills</h2>
+        <div class="paper-skills-list">
+          <div><b>Programming Languages:</b> Python, Java, SQL</div>
+          <div><b>Data Analytics & BI:</b> Microsoft Excel, Power BI, Tableau</div>
+          <div><b>Databases & Cloud:</b> MySQL, TiDB Cloud</div>
+          <div><b>Developer Tools:</b> Git, GitHub, VS Code</div>
+        </div>
+      </section>
+
+      <section class="paper-section">
+        <h2>Projects</h2>
+        
+        <div class="paper-item">
+          <div class="paper-item-top">
+            <h3>Anonymous Community Problem Solving Platform</h3>
+            <span>Java | JavaScript | HTML | CSS | TiDB Cloud</span>
+          </div>
+          <ul class="paper-list">
+            <li>Built an anonymous platform for users to post, discuss, and track community problems.</li>
+            <li>Integrated <strong>TiDB Cloud</strong> and implemented optimized SQL queries with CRUD operations.</li>
+            <li>Configured secure cloud database connectivity for reliable data storage and retrieval.</li>
+          </ul>
+        </div>
+
+        <div class="paper-item">
+          <div class="paper-item-top">
+            <h3>Factory Performance & Equality Analysis Dashboard</h3>
+            <span>Tableau | Excel</span>
+          </div>
+          <ul class="paper-list">
+            <li>Built interactive Tableau dashboards to analyze factory downtime and workforce equality.</li>
+            <li>Identified downtime trends and key machine failures using data visualization.</li>
+            <li>Classified workforce data into Fair, Unfair, and Highly Discriminative categories to generate insights.</li>
+          </ul>
+        </div>
+
+        <div class="paper-item">
+          <div class="paper-item-top">
+            <h3>Academic Decision Engine</h3>
+            <span>Java | Swing | JDBC | MySQL</span>
+          </div>
+          <ul class="paper-list">
+            <li>Built a desktop application to analyze student academic performance and attendance.</li>
+            <li>Implemented CRUD operations using JDBC and MySQL for efficient data management.</li>
+            <li>Applied rule-based evaluation to identify academic risk and support decision-making.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="paper-section">
+        <h2>Certifications</h2>
+        <div class="paper-certs-list">
+          <div>• <b><a href="https://www.coursera.org/account/accomplishments/verify/I169RR8A9ZW0" target="_blank" rel="noreferrer" style="color: #0284c7; text-decoration: none;">IBM Business Intelligence (BI) Essentials</a></b> — Coursera ↗</div>
+          <div>• <b><a href="https://www.theforage.com/completion-certificates/9PBTqmSxAf6zZTseP/io9DzWKe3PTsiS6GG_9PBTqmSxAf6zZTseP_69380d5c813c4c5b33b09006_1773918919377_completion_certificate.pdf" target="_blank" rel="noreferrer" style="color: #0284c7; text-decoration: none;">Deloitte Data Analytics Job Simulation</a></b> — Forage ↗</div>
+          <div>• <b><a href="https://catalog-education.oracle.com/pls/certview/sharebadge?id=D8FCCC51240A70856540BF2F9C47BFB1637833A056C8F5FCC" target="_blank" rel="noreferrer" style="color: #0284c7; text-decoration: none;">Oracle Cloud Infrastructure 2025 Certified Foundations Associate</a></b> — Oracle ↗</div>
+          <div>• <b>Google – Introduction to Generative AI Studio</b> — Google Cloud</div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+  <script>
+    function setResumeMode(mode) {
+      const docView = document.getElementById('docViewWrap');
+      const textView = document.getElementById('textViewWrap');
+      const modeDocBtn = document.getElementById('modeDoc');
+      const modeTextBtn = document.getElementById('modeText');
+
+      if (mode === 'text') {
+        docView.style.display = 'none';
+        textView.style.display = 'block';
+        modeDocBtn.classList.remove('active');
+        modeTextBtn.classList.add('active');
+      } else {
+        docView.style.display = 'flex';
+        textView.style.display = 'none';
+        modeDocBtn.classList.add('active');
+        modeTextBtn.classList.remove('active');
+      }
+    }
+  </script>
+</body>
+</html>
