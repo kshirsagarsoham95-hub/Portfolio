@@ -1,8 +1,156 @@
 // ==========================================================================
-// SOHAM KSHIRSAGAR PORTFOLIO — INTERACTIVITY & LOGIC
+// SOHAM KSHIRSAGAR PORTFOLIO — INTERACTIVITY, SCROLLSPY & CENTRALIZED DATA
 // ==========================================================================
 
-// Theme management
+// ==========================================================================
+// 1. CENTRALIZED EDITABLE EXPERIENCE DATA
+// ==========================================================================
+/**
+ * Centralized editable data object for internship & professional experience.
+ * Update this object in ONE place to reflect changes across the portfolio.
+ */
+const experienceData = {
+  role: "Data Science & Analytics Intern",
+  company: "She Can Foundation",
+  status: "Currently Ongoing",
+  location: "Remote",
+  description: "Working as a Data Science & Analytics Intern at She Can Foundation, contributing to data-driven initiatives focused on collecting, analyzing, and communicating insights from data. The role provides hands-on exposure to practical data science and analytics workflows while supporting projects aligned with the organization's mission of empowering women through data-driven decision-making.",
+  roleFocus: [
+    "Data collection and analysis",
+    "Identifying trends and patterns",
+    "Data visualization and reporting",
+    "Python and SQL",
+    "Data-driven decision support",
+    "Research and analytical problem-solving"
+  ]
+};
+
+// Render Experience into DOM
+function renderExperience() {
+  const container = document.getElementById('experienceContainer');
+  if (!container) return;
+
+  const roleFocusHtml = experienceData.roleFocus && experienceData.roleFocus.length > 0 ? `
+    <div class="exp-role-focus-block">
+      <h5>Role Focus</h5>
+      <div class="exp-focus-grid">
+        ${experienceData.roleFocus.map(item => `
+          <div class="exp-focus-item">
+            <span class="exp-focus-dot"></span>
+            <span>${item}</span>
+          </div>
+        `).join('')}
+      </div>
+    </div>
+  ` : '';
+
+  container.innerHTML = `
+    <article class="experience-card reveal visible">
+      <div class="exp-glow-layer"></div>
+      <div class="experience-card-header">
+        <div class="exp-header-left">
+          <div class="exp-badge-row">
+            <span class="exp-role-badge">INTERNSHIP EXPERIENCE</span>
+            <span class="exp-type-badge">${experienceData.location}</span>
+          </div>
+          <h3 class="exp-role-title">${experienceData.role}</h3>
+          <div class="exp-company-row">
+            <span class="exp-company-icon">🏢</span>
+            <h4 class="exp-company-name">${experienceData.company}</h4>
+          </div>
+        </div>
+        <div class="exp-status-badge">
+          <span class="pulse-dot"></span>
+          <span>${experienceData.status.toUpperCase()}</span>
+        </div>
+      </div>
+      
+      <div class="experience-card-body">
+        <p class="exp-summary-text">${experienceData.description}</p>
+        ${roleFocusHtml}
+      </div>
+    </article>
+  `;
+}
+
+// ==========================================================================
+// 2. ACTIVE NAVIGATION SCROLLSPY (INDICATES CURRENT SECTION)
+// ==========================================================================
+function updateActiveNav() {
+  const sections = document.querySelectorAll('section[id]');
+  if (sections.length === 0) return;
+
+  const scrollPos = window.scrollY + 160; // Offset for fixed top navbar
+  let currentSectionId = '';
+
+  sections.forEach(section => {
+    const top = section.offsetTop;
+    const height = section.offsetHeight;
+    if (scrollPos >= top && scrollPos < top + height) {
+      currentSectionId = section.getAttribute('id');
+    }
+  });
+
+  // Default to home if near the top
+  if (!currentSectionId && window.scrollY < 250) {
+    currentSectionId = 'home';
+  }
+
+  // Update desktop links
+  document.querySelectorAll('.nav-desktop-links a').forEach(link => {
+    const href = link.getAttribute('href');
+    if (href && href.startsWith('#')) {
+      const targetId = href.substring(1);
+      if (targetId === currentSectionId) {
+        link.classList.add('active');
+      } else {
+        link.classList.remove('active');
+      }
+    }
+  });
+
+  // Update drawer links
+  document.querySelectorAll('.drawer-links a').forEach(link => {
+    const href = link.getAttribute('href');
+    if (href && href.startsWith('#')) {
+      const targetId = href.substring(1);
+      if (targetId === currentSectionId) {
+        link.classList.add('active');
+      } else {
+        link.classList.remove('active');
+      }
+    }
+  });
+}
+
+window.addEventListener('scroll', updateActiveNav, { passive: true });
+window.addEventListener('load', updateActiveNav);
+
+// ==========================================================================
+// 3. VERIFIED PROJECTS DATABASE (FOR MODALS & DETAILS)
+// ==========================================================================
+const projectDetails = {
+  decision: {
+    kicker: 'JAVA · SWING · JDBC · MYSQL',
+    title: 'Academic Decision Engine',
+    description: 'A Java desktop application designed to evaluate academic risk using student-related academic indicators such as attendance, internal marks, final marks, and backlog count.',
+    overview: 'Engineered with Java Swing GUI and JDBC connectivity to a MySQL database for structured academic indicator analysis and risk evaluation.',
+    tags: ['Java', 'Java Swing', 'JDBC', 'MySQL'],
+    github: 'https://github.com/kshirsagarsoham95-hub/Academic_Decision_Engine'
+  },
+  tasksync: {
+    kicker: 'HTML · CSS · JAVASCRIPT · NODE.JS',
+    title: 'TaskSync',
+    description: 'A task management web application featuring task organization, subtasks, focus functionality, timers, Kanban-style workflow, Gantt chart functionality, and AI-assisted features.',
+    overview: 'Built using HTML, CSS, JavaScript, and Node.js with interactive task tracking, Kanban board view, Gantt timeline, and focus productivity tools.',
+    tags: ['HTML', 'CSS', 'JavaScript', 'Node.js'],
+    github: 'https://github.com/kshirsagarsoham95-hub/TaskSync'
+  }
+};
+
+// ==========================================================================
+// 4. THEME MANAGEMENT
+// ==========================================================================
 const body = document.body;
 const themeToggle = document.getElementById('themeToggle');
 const drawerThemeToggle = document.getElementById('drawerThemeToggle');
@@ -27,7 +175,9 @@ if (yearEl) {
   yearEl.textContent = new Date().getFullYear();
 }
 
-// Hamburger Menu & Slide-out Drawer
+// ==========================================================================
+// 5. NAVIGATION DRAWER
+// ==========================================================================
 const hamburgerBtn = document.getElementById('hamburgerBtn');
 const menuDrawer = document.getElementById('menuDrawer');
 const drawerBackdrop = document.getElementById('drawerBackdrop');
@@ -60,7 +210,9 @@ if (hamburgerBtn) {
 if (drawerBackdrop) drawerBackdrop.addEventListener('click', closeDrawer);
 drawerLinks.forEach(link => link.addEventListener('click', closeDrawer));
 
-// Scroll Reveal Animations
+// ==========================================================================
+// 6. SCROLL REVEAL OBSERVER
+// ==========================================================================
 const observer = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
@@ -69,60 +221,31 @@ const observer = new IntersectionObserver((entries) => {
   });
 }, { threshold: 0.1 });
 
-document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+function initReveals() {
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+}
 
-// Project Deep Dive Database
-const projectDetails = {
-  community: {
-    kicker: 'JAVA · JAVASCRIPT · TIDB CLOUD · SQL',
-    title: 'Anonymous Community Problem Solving Platform',
-    description: 'A platform empowering community members to report civic and institutional issues anonymously, propose transparent solutions, and track problem resolution status without social friction or fear of bias.',
-    overview: 'Engineered using Java, JavaScript, responsive modern frontend components, and TiDB Cloud for high-reliability distributed SQL storage. Implemented secure CRUD queries, status workflows, and responsive dashboard interfaces.',
-    tags: ['Java', 'JavaScript', 'HTML5', 'CSS3', 'TiDB Cloud', 'MySQL / SQL', 'RESTful API'],
-    github: 'https://github.com/kshirsagarsoham95-hub'
-  },
-  factory: {
-    kicker: 'TABLEAU · MICROSOFT EXCEL · BUSINESS INTELLIGENCE',
-    title: 'Factory Performance & Equality Analysis Dashboard',
-    description: 'An interactive analytical dashboard engineered to track manufacturing line downtimes, isolate root cause machine failures, and analyze workforce equality distribution.',
-    overview: 'Built comprehensive Tableau dashboards utilizing calculated fields, parameter controls, and multi-factor classification algorithms that categorize workforce equality into Fair, Unfair, and Highly Discriminative tiers to give leadership actionable operational clarity.',
-    tags: ['Tableau Desktop', 'Microsoft Excel', 'Data Cleaning', 'Data Modeling', 'Downtime Analysis', 'KPI Dashboards'],
-    github: 'https://github.com/kshirsagarsoham95-hub'
-  },
-  decision: {
-    kicker: 'JAVA · SWING · JDBC · MYSQL',
-    title: 'Academic Decision Engine',
-    description: 'A desktop application created to evaluate student academic risk using attendance ratios, internal performance, backlog markers, and examination indicators.',
-    overview: 'Built with Java Swing and connected via JDBC to a normalized MySQL database. Implements robust rule-based logic to categorize academic risk, generate diagnostic reports, and assist faculty in proactive student mentorship.',
-    tags: ['Java', 'Java Swing', 'JDBC', 'MySQL', 'Relational Databases', 'Rule Engine'],
-    github: 'https://github.com/kshirsagarsoham95-hub/Academic_Decision_Engine'
-  },
-  tasksync: {
-    kicker: 'JAVASCRIPT · NODE.JS · KANBAN · GANTT',
-    title: 'TaskSync Workflow & Productivity Suite',
-    description: 'A full-scale productivity and task management suite featuring Kanban workflows, Gantt timeline tracking, multi-tenant isolation, and focus timers.',
-    overview: 'Engineered a dynamic UI and robust client/server workflow that isolates tasks by user profiles, supports subtasks, tags, deadline management, and AI-assisted workflow planning.',
-    tags: ['JavaScript', 'HTML5', 'CSS3', 'Node.js', 'REST APIs', 'Productivity Tools'],
-    github: 'https://github.com/kshirsagarsoham95-hub/TaskSync'
-  }
-};
-
-// Modal Interaction
+// ==========================================================================
+// 7. MODAL INTERACTION
+// ==========================================================================
 const modal = document.getElementById('projectModal');
 function openProjectModal(key) {
   const p = projectDetails[key];
   if (!p || !modal) return;
 
-  document.getElementById('modalKicker').textContent = p.kicker;
-  document.getElementById('modalTitle').textContent = p.title;
-  document.getElementById('modalDescription').textContent = p.description;
-  document.getElementById('modalOverview').textContent = p.overview;
-  
+  const kicker = document.getElementById('modalKicker');
+  const title = document.getElementById('modalTitle');
+  const desc = document.getElementById('modalDescription');
+  const overview = document.getElementById('modalOverview');
   const tagsContainer = document.getElementById('modalTags');
-  tagsContainer.innerHTML = p.tags.map(tag => `<span>${tag}</span>`).join('');
-  
   const githubLink = document.getElementById('modalGithub');
-  githubLink.href = p.github;
+
+  if (kicker) kicker.textContent = p.kicker;
+  if (title) title.textContent = p.title;
+  if (desc) desc.textContent = p.description;
+  if (overview) overview.textContent = p.overview;
+  if (tagsContainer) tagsContainer.innerHTML = p.tags.map(tag => `<span>${tag}</span>`).join('');
+  if (githubLink) githubLink.href = p.github;
 
   modal.classList.add('open');
   modal.setAttribute('aria-hidden', 'false');
@@ -137,13 +260,15 @@ function closeProjectModal() {
 }
 
 // Project Card Event Listeners
-document.querySelectorAll('.project-card').forEach(card => {
-  card.addEventListener('click', (e) => {
-    if (e.target.closest('a')) return;
-    const projectKey = card.dataset.project;
-    if (projectKey) openProjectModal(projectKey);
+function initProjectCards() {
+  document.querySelectorAll('.project-card').forEach(card => {
+    card.addEventListener('click', (e) => {
+      if (e.target.closest('a')) return;
+      const projectKey = card.dataset.project;
+      if (projectKey) openProjectModal(projectKey);
+    });
   });
-});
+}
 
 const modalCloseBtn = document.querySelector('.modal-close');
 const modalBackdrop = document.querySelector('.modal-backdrop');
@@ -157,33 +282,9 @@ document.addEventListener('keydown', (e) => {
   }
 });
 
-// Contact Quick Actions & Form Handler
-function copyContact(text, label) {
-  if (navigator.clipboard) {
-    navigator.clipboard.writeText(text).then(() => {
-      showToast(`${label} copied to clipboard!`);
-    }).catch(() => {
-      prompt('Copy to clipboard:', text);
-    });
-  } else {
-    prompt('Copy to clipboard:', text);
-  }
-}
-
-function handleContact(e) {
-  e.preventDefault();
-  const name = document.getElementById('contactName')?.value || '';
-  const email = document.getElementById('contactEmail')?.value || '';
-  const message = document.getElementById('contactMessage')?.value || '';
-
-  const subject = encodeURIComponent(`Portfolio Inquiry from ${name}`);
-  const bodyText = encodeURIComponent(`Hi Soham,\n\n${message}\n\nFrom: ${name} (${email})`);
-  
-  window.location.href = `mailto:kshirsagarsoham95@gmail.com?subject=${subject}&body=${bodyText}`;
-  showToast('Opening your email client...');
-}
-
-// Toast Notification
+// ==========================================================================
+// 8. TOAST NOTIFICATION
+// ==========================================================================
 function showToast(msg) {
   const existing = document.getElementById('toastNotification');
   if (existing) existing.remove();
@@ -213,3 +314,19 @@ function showToast(msg) {
     setTimeout(() => toast.remove(), 350);
   }, 2500);
 }
+
+// ==========================================================================
+// 9. INITIALIZE ON DOM LOAD
+// ==========================================================================
+document.addEventListener('DOMContentLoaded', () => {
+  renderExperience();
+  initProjectCards();
+  initReveals();
+  updateActiveNav();
+});
+
+// Run once immediately in case script loads after DOM
+renderExperience();
+initProjectCards();
+initReveals();
+updateActiveNav();

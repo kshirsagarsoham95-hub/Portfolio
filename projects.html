@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Soham Kshirsagar | Projects & Technical Work</title>
-  <meta name="description" content="Technical projects and analytics dashboards by Soham Kshirsagar — Data Analytics, SQL, Python, Java, TiDB Cloud, Tableau.">
+  <title>Soham Kshirsagar | Featured Projects</title>
+  <meta name="description" content="Verified technical projects by Soham Kshirsagar — Academic Decision Engine and TaskSync.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,13 +19,15 @@
   <header class="nav-wrap">
     <nav class="nav">
       <a class="brand" href="index.html">
-        <img src="profile.jpg" alt="Soham Kshirsagar" class="brand-avatar-mini">
+        <img src="assets/soham-profile.jpg" onerror="this.src='profile.jpg'" alt="Soham Kshirsagar" class="brand-avatar-mini">
         <b>Soham Kshirsagar</b>
       </a>
 
       <!-- Desktop Links -->
       <div class="nav-desktop-links">
         <a href="index.html">← Back to Home</a>
+        <a href="index.html#experience">Experience</a>
+        <a href="index.html#skills">Skills</a>
         <a class="resume-link" href="resume.html">Resume ↗</a>
       </div>
 
@@ -47,6 +49,7 @@
     <div class="drawer-links">
       <a href="index.html">Home <span>→</span></a>
       <a href="index.html#about">About Me <span>→</span></a>
+      <a href="index.html#experience">Internship Experience <span>→</span></a>
       <a href="index.html#skills">Technical Skills <span>→</span></a>
       <a href="projects.html" style="color: var(--accent-cyan);">Featured Projects <span>↗</span></a>
       <a href="index.html#certifications">Certifications <span>→</span></a>
@@ -65,127 +68,65 @@
   <main class="projects-page-container">
     <div class="projects-page-header reveal">
       <div class="eyebrow">PORTFOLIO SHOWCASE</div>
-      <h1>Featured Projects & Work</h1>
-      <p>A collection of applications, distributed database systems, and interactive business intelligence dashboards built by Soham Kshirsagar.</p>
+      <h1>Featured Projects</h1>
+      <p>Verified software engineering and decision analysis applications built by Soham Kshirsagar.</p>
     </div>
 
     <div class="project-grid">
-      <!-- Project 1: Anonymous Community -->
-      <article class="project-card reveal" data-project="community">
-        <div class="project-card-header">
-          <div class="project-meta">
-            <span class="project-category">Full-Stack & Cloud Database</span>
-            <span class="project-number">01</span>
-          </div>
-          <h2>Anonymous Community Problem Solving Platform</h2>
-        </div>
-        <div class="project-body">
-          <p>An anonymous platform empowering community members to post, discuss, and track local problems and resolutions without fear of bias or social friction.</p>
-          <ul class="project-bullets">
-            <li>Integrated <strong>TiDB Cloud</strong> with optimized SQL queries and transactional CRUD operations.</li>
-            <li>Configured secure cloud database connectivity for reliable multi-user data storage and retrieval.</li>
-            <li>Built responsive frontend dashboards with interactive problem tracking workflows.</li>
-          </ul>
-          <div class="project-tags">
-            <span>Java</span>
-            <span>JavaScript</span>
-            <span>HTML5</span>
-            <span>CSS3</span>
-            <span>TiDB Cloud</span>
-            <span>MySQL / SQL</span>
-          </div>
-          <div class="project-actions">
-            <button class="detail-btn">View Deep Dive ↗</button>
-            <a href="https://github.com/kshirsagarsoham95-hub" target="_blank" rel="noreferrer" id="projPageLinkCommunity">View Code / Repository ↗</a>
-          </div>
-        </div>
-      </article>
-
-      <!-- Project 2: Factory Performance Dashboard -->
-      <article class="project-card reveal" data-project="factory">
-        <div class="project-card-header">
-          <div class="project-meta">
-            <span class="project-category">Data Analytics & Business Intelligence</span>
-            <span class="project-number">02</span>
-          </div>
-          <h2>Factory Performance & Equality Analysis Dashboard</h2>
-        </div>
-        <div class="project-body">
-          <p>An interactive analytical dashboard engineered to track manufacturing line downtimes, isolate root cause machine failures, and evaluate workforce equality distribution.</p>
-          <ul class="project-bullets">
-            <li>Identified critical downtime patterns and key machine failure points using data visualization.</li>
-            <li>Classified workforce data into Fair, Unfair, and Highly Discriminative categories to provide actionable operational insights.</li>
-            <li>Implemented dynamic KPI controls and calculated fields for multi-factor performance assessment.</li>
-          </ul>
-          <div class="project-tags">
-            <span>Tableau Desktop</span>
-            <span>Microsoft Excel</span>
-            <span>Data Modeling</span>
-            <span>Downtime Analytics</span>
-          </div>
-          <div class="project-actions">
-            <button class="detail-btn">View Deep Dive ↗</button>
-            <a href="https://github.com/kshirsagarsoham95-hub" target="_blank" rel="noreferrer" id="projPageLinkFactory">View Dashboard / Code ↗</a>
-          </div>
-        </div>
-      </article>
-
-      <!-- Project 3: Academic Decision Engine -->
+      <!-- Project 1: Academic Decision Engine -->
       <article class="project-card reveal" data-project="decision">
         <div class="project-card-header">
           <div class="project-meta">
-            <span class="project-category">Java & Relational Databases</span>
-            <span class="project-number">03</span>
+            <span class="project-category">Java & MySQL</span>
+            <span class="project-number">01</span>
           </div>
           <h2>Academic Decision Engine</h2>
         </div>
         <div class="project-body">
-          <p>A desktop application created to evaluate student academic risk using attendance ratios, internal marks, and backlog markers.</p>
+          <p>A Java desktop application designed to evaluate academic risk using student-related academic indicators such as attendance, internal marks, final marks, and backlog count.</p>
           <ul class="project-bullets">
-            <li>Implemented CRUD operations using JDBC and MySQL for structured academic record management.</li>
-            <li>Applied rule-based evaluation logic to categorize student risk and generate diagnostic mentorship reports.</li>
-            <li>Engineered an intuitive Java Swing GUI for academic administrative workflows.</li>
+            <li>Designed desktop user interface with <strong>Java Swing</strong> for administrative operations.</li>
+            <li>Implemented database connectivity with <strong>JDBC</strong> and structured <strong>MySQL</strong> schema.</li>
+            <li>Evaluates academic indicators to identify academic risk factors.</li>
           </ul>
           <div class="project-tags">
             <span>Java</span>
-            <span>Java Swing</span>
+            <span>Swing</span>
             <span>JDBC</span>
             <span>MySQL</span>
-            <span>Rule Engine</span>
           </div>
           <div class="project-actions">
-            <button class="detail-btn">View Deep Dive ↗</button>
-            <a href="https://github.com/kshirsagarsoham95-hub/Academic_Decision_Engine" target="_blank" rel="noreferrer" id="projPageLinkDecision">View Code / Repository ↗</a>
+            <button class="detail-btn">View Details ↗</button>
+            <a href="https://github.com/kshirsagarsoham95-hub/Academic_Decision_Engine" target="_blank" rel="noreferrer" id="projPageLinkDecision">GitHub Repository ↗</a>
           </div>
         </div>
       </article>
 
-      <!-- Project 4: TaskSync -->
+      <!-- Project 2: TaskSync -->
       <article class="project-card reveal" data-project="tasksync">
         <div class="project-card-header">
           <div class="project-meta">
-            <span class="project-category">Interactive Web Application</span>
-            <span class="project-number">04</span>
+            <span class="project-category">Full-Stack Web</span>
+            <span class="project-number">02</span>
           </div>
-          <h2>TaskSync Workflow & Productivity Suite</h2>
+          <h2>TaskSync</h2>
         </div>
         <div class="project-body">
-          <p>A full-scale productivity and task management suite featuring Kanban workflows, Gantt timeline tracking, and multi-tenant data isolation.</p>
+          <p>A task management web application featuring task organization, subtasks, focus functionality, timers, Kanban-style workflow, Gantt chart functionality, and AI-assisted features.</p>
           <ul class="project-bullets">
-            <li>Engineered an interactive Kanban interface with deadline tracking and user-isolated task boards.</li>
-            <li>Integrated Gantt timeline visualization and focus timer modules for agile daily workflows.</li>
-            <li>Built with clean modular JavaScript and responsive modern UI components.</li>
+            <li>Structured task management with subtask breakdown and focus timers.</li>
+            <li>Interactive visual planning with Kanban boards and Gantt chart functionality.</li>
+            <li>Integrated AI-assisted features with responsive JavaScript and Node.js backend.</li>
           </ul>
           <div class="project-tags">
+            <span>HTML</span>
+            <span>CSS</span>
             <span>JavaScript</span>
-            <span>HTML5</span>
-            <span>CSS3</span>
             <span>Node.js</span>
-            <span>Kanban UI</span>
           </div>
           <div class="project-actions">
-            <button class="detail-btn">View Deep Dive ↗</button>
-            <a href="https://github.com/kshirsagarsoham95-hub/TaskSync" target="_blank" rel="noreferrer" id="projPageLinkTasksync">View Code / Repository ↗</a>
+            <button class="detail-btn">View Details ↗</button>
+            <a href="https://github.com/kshirsagarsoham95-hub/TaskSync" target="_blank" rel="noreferrer" id="projPageLinkTasksync">GitHub Repository ↗</a>
           </div>
         </div>
       </article>
@@ -194,6 +135,7 @@
 
   <footer>
     <div><b>SK</b> · Soham Kshirsagar — Pune, Maharashtra</div>
+    <div>B.Tech Computer Engineering · AISSMS IOIT, Pune</div>
     <div>© <span id="year"></span> All rights reserved.</div>
   </footer>
 

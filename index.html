@@ -1,34 +1,41 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Soham Kshirsagar — Computer Engineering undergraduate passionate about Data Analytics, SQL, Python, Tableau, Power BI, and Software Engineering.">
-  <meta property="og:title" content="Soham Kshirsagar | Data Analytics & Software Engineering">
-  <meta property="og:description" content="Portfolio of Soham Kshirsagar — B.Tech Computer Engineering student at AISSMS IOIT, Pune.">
+  <meta name="description"
+    content="Soham Kshirsagar — 3rd Year B.Tech Computer Engineering student at AISSMS IOIT, Pune. Career positioning in Data Engineer + Data Analyst, with interest in Data Science.">
+  <meta property="og:title" content="Soham Kshirsagar | Data Engineer + Data Analyst">
+  <meta property="og:description"
+    content="Portfolio of Soham Kshirsagar — B.Tech Computer Engineering student at AISSMS IOIT, Pune. Data Science & Analytics Intern at She Can Foundation.">
   <meta property="og:type" content="website">
-  <title>Soham Kshirsagar | Data Analytics & Software Engineering</title>
+  <title>Soham Kshirsagar | Data Engineer + Data Analyst</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700;800&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
   <div class="ambient ambient-one"></div>
   <div class="ambient ambient-two"></div>
 
-  <!-- Navigation Bar with Hamburger Menu -->
+  <!-- Navigation Bar with Active Section Scrollspy -->
   <header class="nav-wrap">
     <nav class="nav">
       <a class="brand" href="#home">
-        <img src="profile.jpg" alt="Soham Kshirsagar" class="brand-avatar-mini">
+        <img src="assets/soham-profile.jpg" onerror="this.src='profile.jpg'" alt="Soham Kshirsagar" class="brand-avatar-mini">
         <b>Soham Kshirsagar</b>
       </a>
 
-      <!-- Desktop Links -->
+      <!-- Desktop Links with Active State Effect -->
       <div class="nav-desktop-links">
         <a href="#about">About</a>
+        <a href="#experience">Experience</a>
         <a href="#skills">Skills</a>
         <a href="projects.html">Projects ↗</a>
         <a href="#certifications">Certifications</a>
@@ -54,10 +61,11 @@
     <div class="drawer-links">
       <a href="#home">Home <span>→</span></a>
       <a href="#about">About Me <span>→</span></a>
+      <a href="#experience">Internship Experience <span>→</span></a>
       <a href="#skills">Technical Skills <span>→</span></a>
       <a href="projects.html">Featured Projects <span>↗</span></a>
       <a href="#certifications">Certifications <span>→</span></a>
-      <a href="#contact">Contact <span>→</span></a>
+      <a href="#contact">Contact & Connect <span>→</span></a>
       <a href="resume.html" style="color: var(--accent-cyan);">Resume (PDF) <span>↗</span></a>
     </div>
     <div class="drawer-footer">
@@ -70,135 +78,217 @@
   </div>
 
   <main>
-    <!-- HERO SECTION (WITH LARGE DIRECT PORTRAIT PHOTO) -->
+    <!-- HERO SECTION -->
     <section id="home" class="hero section">
       <div class="hero-copy reveal">
         <div class="eyebrow"><span class="pulse"></span> OPEN TO INTERNSHIPS & ROLES</div>
         <h1>Soham<br><span>Kshirsagar.</span></h1>
-        <h2>Data Analytics <span>&</span> Software Engineering</h2>
-        <p>Computer Engineering undergraduate at AISSMS IOIT Pune with hands-on experience in SQL, Python, Excel, Power BI, Tableau, and Java. Passionate about data analytics, visualization, and solving real-world business problems.</p>
+        <h2>Data Engineer <span>+</span> Data Analyst</h2>
+        <p>3rd Year B.Tech Computer Engineering student at AISSMS IOIT, Pune. Focused on Data Engineering and Data Analytics, with strong interest in Data Science.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="projects.html">
             Explore Projects
-            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
           </a>
           <a class="btn btn-ghost" href="resume.html">
             View & Download Resume
-            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3" />
+            </svg>
           </a>
         </div>
         <div class="socials">
           <a href="https://github.com/kshirsagarsoham95-hub" target="_blank" rel="noreferrer">
-            <svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+            <svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24">
+              <path
+                d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+            </svg>
             GitHub
           </a>
           <a href="https://linkedin.com/in/soham-kshirsagar" target="_blank" rel="noreferrer">
-            <svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+            <svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24">
+              <path
+                d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+            </svg>
             LinkedIn
           </a>
           <a href="mailto:kshirsagarsoham95@gmail.com">
-            <svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24"><path d="M0 3v18h24v-18h-24zm21.518 2l-9.518 7.713-9.518-7.713h19.036zm-19.518 14v-11.817l9.214 7.467c.228.185.509.28.79.28.281 0 .562-.095.79-.28l9.204-7.459v11.809h-20z"/></svg>
+            <svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24">
+              <path
+                d="M0 3v18h24v-18h-24zm21.518 2l-9.518 7.713-9.518-7.713h19.036zm-19.518 14v-11.817l9.214 7.467c.228.185.509.28.79.28.281 0 .562-.095.79-.28l9.204-7.459v11.809h-20z" />
+            </svg>
             Email
           </a>
         </div>
       </div>
 
-      <!-- Large Direct Portrait Photo Frame -->
+      <!-- Large Portrait Photo Frame -->
       <div class="hero-portrait-stage reveal">
         <div class="hero-portrait-frame">
-          <img src="profile.jpg" alt="Soham Kshirsagar" class="hero-portrait-img">
+          <img src="assets/soham-profile.jpg" onerror="this.src='profile.jpg'" alt="Soham Kshirsagar" class="hero-portrait-img">
           <div class="hero-portrait-badge">
             <div class="portrait-badge-text">
               <b>Soham Kshirsagar</b>
-              <small>B.Tech Computer Engineering · AISSMS IOIT</small>
+              <small>B.Tech Computer Engineering · AISSMS IOIT, Pune</small>
             </div>
-            <div class="portrait-cgpa-pill">CGPA 8.14</div>
+            <div class="portrait-cgpa-pill">3rd Year</div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ABOUT SECTION (EXPANDED WITH RICH PROJECT & ACADEMIC DETAILS) -->
+    <!-- ABOUT SECTION -->
     <section id="about" class="section">
-      <div class="section-head reveal"><span>01</span><h3>About Me</h3></div>
+      <div class="section-head reveal"><span>01</span>
+        <h3>About Me</h3>
+      </div>
       <div class="about-grid">
         <div class="about-title reveal">
-          <h2>Transforming raw datasets into <em>actionable business intelligence</em> and dependable software.</h2>
+          <h2>Building robust foundations in <em>data engineering, analytics,</em> and software systems.</h2>
         </div>
-        
+
         <div class="about-details-cards reveal">
           <!-- Card 1: Academic & Background -->
           <div class="about-card">
             <div class="about-card-icon">🎓</div>
             <h4>Academic Foundation</h4>
-            <p>Undergraduate in Computer Engineering at <strong>AISSMS Institute of Information Technology, Pune</strong> (2024–Present, CGPA: 8.14). Built solid foundations in algorithms, relational database architectures, and data structures.</p>
+            <p>3rd Year undergraduate in Computer Engineering at <strong>AISSMS IOIT, Pune</strong>. Developing solid fundamentals in algorithms, relational database architectures, and distributed data systems.</p>
           </div>
 
-          <!-- Card 2: Analytical & Business Intelligence -->
+          <!-- Card 2: Analytical & Engineering Focus -->
           <div class="about-card">
             <div class="about-card-icon">📊</div>
-            <h4>Data Analytics & Visualization</h4>
-            <p>Specialized in cleaning, transforming, and modeling complex datasets. Built interactive Tableau dashboards to pinpoint factory machine downtime root causes and classify workforce equality patterns using multi-factor algorithms.</p>
+            <h4>Data & Analytics Focus</h4>
+            <p>Hands-on work with SQL, Python, Excel, Power BI, Tableau, and Pandas for data cleaning, transformation, and interactive analytical reporting.</p>
           </div>
 
-          <!-- Card 3: Software & Cloud Databases -->
+          <!-- Card 3: Software & Database Systems -->
           <div class="about-card">
             <div class="about-card-icon">⚙️</div>
-            <h4>Engineering & Cloud Systems</h4>
-            <p>Engineered full-stack solutions and desktop systems. Integrated <strong>TiDB Cloud</strong> for distributed problem-solving platforms, and applied rule engines with JDBC & MySQL to evaluate student academic risk.</p>
+            <h4>Engineering & Databases</h4>
+            <p>Practical experience building desktop and web applications, working with relational databases (MySQL, TiDB), and data analytics workflows.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SKILLS SECTION (STRICTLY AUTHENTIC RESUME SKILLS) -->
-    <section id="skills" class="section">
-      <div class="section-head reveal"><span>02</span><h3>Technical Skills</h3></div>
-      <div class="skills-grid">
-        <!-- Programming Languages -->
-        <article class="skill-card reveal">
-          <div class="skill-card-top">
-            <div class="skill-icon">💻</div>
-            <div>
-              <h4>Programming Languages</h4>
+    <!-- EXPERIENCE SECTION (CENTRALIZED & DYNAMIC) -->
+    <section id="experience" class="section">
+      <div class="section-head reveal"><span>02</span>
+        <h3>Experience</h3>
+      </div>
+      <div id="experienceContainer">
+        <!-- Rendered dynamically by script.js from centralized experienceData object -->
+        <article class="experience-card reveal">
+          <div class="exp-glow-layer"></div>
+          <div class="experience-card-header">
+            <div class="exp-header-left">
+              <div class="exp-badge-row">
+                <span class="exp-role-badge">INTERNSHIP EXPERIENCE</span>
+                <span class="exp-type-badge">Remote</span>
+              </div>
+              <h3 class="exp-role-title">Data Science & Analytics Intern</h3>
+              <div class="exp-company-row">
+                <span class="exp-company-icon">🏢</span>
+                <h4 class="exp-company-name">She Can Foundation</h4>
+              </div>
+            </div>
+            <div class="exp-status-badge">
+              <span class="pulse-dot"></span>
+              <span>CURRENTLY ONGOING</span>
             </div>
           </div>
-          <p>Core programming capabilities for data analysis and backend logic.</p>
-          <div class="tags">
-            <span>Python</span>
-            <span>Java</span>
-            <span>SQL</span>
+          <div class="experience-card-body">
+            <p class="exp-summary-text">Working as a Data Science & Analytics Intern at She Can Foundation, contributing to data-driven initiatives focused on collecting, analyzing, and communicating insights from data. The role provides hands-on exposure to practical data science and analytics workflows while supporting projects aligned with the organization's mission of empowering women through data-driven decision-making.</p>
+            <div class="exp-role-focus-block">
+              <h5>Role Focus</h5>
+              <div class="exp-focus-grid">
+                <div class="exp-focus-item">
+                  <span class="exp-focus-dot"></span>
+                  <span>Data collection and analysis</span>
+                </div>
+                <div class="exp-focus-item">
+                  <span class="exp-focus-dot"></span>
+                  <span>Identifying trends and patterns</span>
+                </div>
+                <div class="exp-focus-item">
+                  <span class="exp-focus-dot"></span>
+                  <span>Data visualization and reporting</span>
+                </div>
+                <div class="exp-focus-item">
+                  <span class="exp-focus-dot"></span>
+                  <span>Python and SQL</span>
+                </div>
+                <div class="exp-focus-item">
+                  <span class="exp-focus-dot"></span>
+                  <span>Data-driven decision support</span>
+                </div>
+                <div class="exp-focus-item">
+                  <span class="exp-focus-dot"></span>
+                  <span>Research and analytical problem-solving</span>
+                </div>
+              </div>
+            </div>
           </div>
         </article>
+      </div>
+    </section>
 
-        <!-- Data Analytics & BI -->
+    <!-- SKILLS SECTION (FACTUALLY GROUNDED) -->
+    <section id="skills" class="section">
+      <div class="section-head reveal"><span>03</span>
+        <h3>Technical Skills</h3>
+      </div>
+      <div class="skills-grid">
+        <!-- Data & Analytics -->
         <article class="skill-card reveal">
           <div class="skill-card-top">
             <div class="skill-icon">📊</div>
             <div>
-              <h4>Data Analytics & BI</h4>
+              <h4>Data & Analytics</h4>
             </div>
           </div>
-          <p>Data modeling, KPI tracking, and interactive dashboarding.</p>
+          <p>Analytical tooling, data manipulation, and business intelligence.</p>
           <div class="tags">
-            <span>Microsoft Excel</span>
+            <span>SQL</span>
+            <span>Excel</span>
             <span>Power BI</span>
             <span>Tableau</span>
+            <span>Pandas</span>
+            <span>Data Cleaning</span>
+            <span>Data Visualization</span>
           </div>
         </article>
 
-        <!-- Databases & Cloud -->
+        <!-- Programming -->
+        <article class="skill-card reveal">
+          <div class="skill-card-top">
+            <div class="skill-icon">💻</div>
+            <div>
+              <h4>Programming</h4>
+            </div>
+          </div>
+          <p>Core programming languages for software logic and analytics.</p>
+          <div class="tags">
+            <span>Python</span>
+            <span>Java</span>
+          </div>
+        </article>
+
+        <!-- Databases -->
         <article class="skill-card reveal">
           <div class="skill-card-top">
             <div class="skill-icon">🗄️</div>
             <div>
-              <h4>Databases & Cloud</h4>
+              <h4>Databases</h4>
             </div>
           </div>
-          <p>Relational schema design, CRUD queries, and cloud database connectivity.</p>
+          <p>Relational schemas, structured querying, and database management.</p>
           <div class="tags">
             <span>MySQL</span>
-            <span>TiDB Cloud</span>
+            <span>TiDB</span>
           </div>
         </article>
 
@@ -207,14 +297,16 @@
           <div class="skill-card-top">
             <div class="skill-icon">🛠️</div>
             <div>
-              <h4>Developer Tools</h4>
+              <h4>Tools & Environments</h4>
             </div>
           </div>
-          <p>Version control, development environments, and collaborative workflows.</p>
+          <p>Version control systems, notebook environments, and IDEs.</p>
           <div class="tags">
             <span>Git</span>
             <span>GitHub</span>
             <span>VS Code</span>
+            <span>IntelliJ IDEA</span>
+            <span>Jupyter</span>
           </div>
         </article>
       </div>
@@ -222,77 +314,85 @@
 
     <!-- PROJECTS CALLOUT (SEPARATE PAGE OPENER) -->
     <section id="projects" class="section compact">
-      <div class="section-head reveal"><span>03</span><h3>Projects & Technical Work</h3></div>
+      <div class="section-head reveal"><span>04</span>
+        <h3>Featured Projects</h3>
+      </div>
       <div class="projects-cta-card reveal">
         <div class="projects-cta-content">
           <h2>Featured Engineering & Analytics Projects</h2>
-          <p>Explore detailed breakdowns, architectures, downtime analytics dashboards, and repositories for the Anonymous Community Platform, Factory Analytics, Academic Decision Engine, and TaskSync.</p>
+          <p>Explore verified project details and repositories for the Academic Decision Engine (Java & MySQL) and TaskSync (Full-Stack Web Productivity Suite).</p>
         </div>
         <a class="btn btn-primary" href="projects.html">
-          Explore All Projects
-          <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
+          Explore Projects
+          <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3" />
+          </svg>
         </a>
       </div>
     </section>
 
     <!-- CERTIFICATIONS SECTION -->
     <section id="certifications" class="section compact">
-      <div class="section-head reveal"><span>04</span><h3>Certifications</h3></div>
+      <div class="section-head reveal"><span>05</span>
+        <h3>Certifications</h3>
+      </div>
       <div class="cert-grid">
-        <!-- 1. IBM Certification -->
+        <!-- 1. Oracle Certification -->
+        <article class="cert-card reveal">
+          <div>
+            <div class="cert-badge-logo" title="Oracle">
+              <svg class="cert-brand-svg" viewBox="0 0 106 24" xmlns="http://www.w3.org/2000/svg">
+                <path fill="#F80000"
+                  d="M13 2.5C5.8 2.5 0 7 0 12.5S5.8 22.5 13 22.5 26 18 26 12.5 20.2 2.5 13 2.5zm0 15.2c-4.2 0-7.5-2.5-7.5-5.2s3.3-5.2 7.5-5.2 7.5 2.5 7.5 5.2-3.3 5.2-7.5 5.2z" />
+                <text x="31" y="17.2" font-family="'Inter', -apple-system, sans-serif" font-size="14" font-weight="800"
+                  fill="#F80000" letter-spacing="0.8px">ORACLE</text>
+              </svg>
+            </div>
+            <small>Oracle University</small>
+            <h3>Oracle Cloud Infrastructure Foundations Associate</h3>
+          </div>
+          <a href="assets/oracle-oci-certificate.jpg" target="_blank" rel="noreferrer" class="cert-verify-link" id="certLinkOracle">Verify Credential ↗</a>
+        </article>
+
+        <!-- 2. IBM Certification -->
         <article class="cert-card reveal">
           <div>
             <div class="cert-badge-logo" title="IBM">
               <svg class="cert-brand-svg" viewBox="0 0 100 40" xmlns="http://www.w3.org/2000/svg">
                 <g fill="#0F62FE">
-                  <!-- Stripe 1 -->
                   <rect x="0" y="0" width="20" height="3.6" />
                   <rect x="28" y="0" width="27" height="3.6" />
                   <rect x="68" y="0" width="7" height="3.6" />
                   <rect x="93" y="0" width="7" height="3.6" />
-
-                  <!-- Stripe 2 -->
                   <rect x="0" y="5.2" width="20" height="3.6" />
                   <rect x="28" y="5.2" width="30" height="3.6" />
                   <rect x="68" y="5.2" width="9" height="3.6" />
                   <rect x="91" y="5.2" width="9" height="3.6" />
-
-                  <!-- Stripe 3 -->
                   <rect x="6.5" y="10.4" width="7" height="3.6" />
                   <rect x="28" y="10.4" width="7" height="3.6" />
                   <rect x="51" y="10.4" width="7" height="3.6" />
                   <rect x="68" y="10.4" width="11" height="3.6" />
                   <rect x="89" y="10.4" width="11" height="3.6" />
-
-                  <!-- Stripe 4 -->
                   <rect x="6.5" y="15.6" width="7" height="3.6" />
                   <rect x="28" y="15.6" width="28" height="3.6" />
                   <rect x="68" y="15.6" width="7" height="3.6" />
                   <rect x="75" y="15.6" width="8" height="3.6" />
                   <rect x="85" y="15.6" width="8" height="3.6" />
                   <rect x="93" y="15.6" width="7" height="3.6" />
-
-                  <!-- Stripe 5 -->
                   <rect x="6.5" y="20.8" width="7" height="3.6" />
                   <rect x="28" y="20.8" width="28" height="3.6" />
                   <rect x="68" y="20.8" width="7" height="3.6" />
                   <rect x="78" y="20.8" width="12" height="3.6" />
                   <rect x="93" y="20.8" width="7" height="3.6" />
-
-                  <!-- Stripe 6 -->
                   <rect x="6.5" y="26.0" width="7" height="3.6" />
                   <rect x="28" y="26.0" width="7" height="3.6" />
                   <rect x="53" y="26.0" width="7" height="3.6" />
                   <rect x="68" y="26.0" width="7" height="3.6" />
                   <rect x="93" y="26.0" width="7" height="3.6" />
-
-                  <!-- Stripe 7 -->
                   <rect x="0" y="31.2" width="20" height="3.6" />
                   <rect x="28" y="31.2" width="32" height="3.6" />
                   <rect x="68" y="31.2" width="7" height="3.6" />
                   <rect x="93" y="31.2" width="7" height="3.6" />
-
-                  <!-- Stripe 8 -->
                   <rect x="0" y="36.4" width="20" height="3.6" />
                   <rect x="28" y="36.4" width="28" height="3.6" />
                   <rect x="68" y="36.4" width="7" height="3.6" />
@@ -301,128 +401,117 @@
               </svg>
             </div>
             <small>Coursera · IBM</small>
-            <h3>Business Intelligence (BI) Essentials</h3>
+            <h3>IBM Business Analyst</h3>
           </div>
-          <a href="https://www.coursera.org/account/accomplishments/verify/I169RR8A9ZW0" target="_blank" rel="noreferrer" class="cert-verify-link" id="certLinkIBM">Verify Credential ↗</a>
+          <a href="https://www.coursera.org/account/accomplishments/verify/I169RR8A9ZW0" target="_blank"
+            rel="noreferrer" class="cert-verify-link" id="certLinkIBM">Verify Credential ↗</a>
         </article>
 
-        <!-- 2. Deloitte Certification -->
+        <!-- 3. Deloitte Certification -->
         <article class="cert-card reveal">
           <div>
             <div class="cert-badge-logo" title="Deloitte">
-              <svg class="cert-brand-svg" viewBox="0 0 95 24" xmlns="http://www.w3.org/2000/svg">
-                <text x="0" y="18" font-family="'Inter', -apple-system, sans-serif" font-size="19" font-weight="800" fill="currentColor" letter-spacing="-0.5px">Deloitte</text>
-                <circle cx="83" cy="15.5" r="3.2" fill="#86BC25" />
+              <svg class="cert-brand-svg" viewBox="0 0 105 24" xmlns="http://www.w3.org/2000/svg">
+                <text x="0" y="17.5" font-family="'Inter', -apple-system, sans-serif" font-size="16" font-weight="800" fill="currentColor" letter-spacing="-0.5px">Deloitte<tspan fill="#86BC25">.</tspan></text>
               </svg>
             </div>
             <small>Forage · Deloitte</small>
-            <h3>Deloitte Data Analytics Job Simulation</h3>
+            <h3>Deloitte Data Visualization</h3>
           </div>
-          <a href="https://www.theforage.com/completion-certificates/9PBTqmSxAf6zZTseP/io9DzWKe3PTsiS6GG_9PBTqmSxAf6zZTseP_69380d5c813c4c5b33b09006_1773918919377_completion_certificate.pdf" target="_blank" rel="noreferrer" class="cert-verify-link" id="certLinkDeloitte">Verify Credential ↗</a>
+          <a href="https://www.theforage.com/completion-certificates/9PBTqmSxAf6zZTseP/io9DzWKe3PTsiS6GG_9PBTqmSxAf6zZTseP_69380d5c813c4c5b33b09006_1773918919377_completion_certificate.pdf"
+            target="_blank" rel="noreferrer" class="cert-verify-link" id="certLinkDeloitte">Verify Credential ↗</a>
         </article>
 
-        <!-- 3. Oracle Certification -->
-        <article class="cert-card reveal">
-          <div>
-            <div class="cert-badge-logo" title="Oracle">
-              <svg class="cert-brand-svg" viewBox="0 0 106 24" xmlns="http://www.w3.org/2000/svg">
-                <path fill="#F80000" d="M13 2.5C5.8 2.5 0 7 0 12.5S5.8 22.5 13 22.5 26 18 26 12.5 20.2 2.5 13 2.5zm0 15.2c-4.2 0-7.5-2.5-7.5-5.2s3.3-5.2 7.5-5.2 7.5 2.5 7.5 5.2-3.3 5.2-7.5 5.2z"/>
-                <text x="31" y="17.2" font-family="'Inter', -apple-system, sans-serif" font-size="14" font-weight="800" fill="#F80000" letter-spacing="0.8px">ORACLE</text>
-              </svg>
-            </div>
-            <small>Oracle Cloud</small>
-            <h3>Oracle Cloud Infrastructure 2025 Certified Foundations</h3>
-          </div>
-          <a href="https://catalog-education.oracle.com/pls/certview/sharebadge?id=D8FCCC51240A70856540BF2F9C47BFB1637833A056C8F5FCC" target="_blank" rel="noreferrer" class="cert-verify-link" id="certLinkOracle">Verify Credential ↗</a>
-        </article>
-
-        <!-- 4. Google Cloud Certification -->
+        <!-- 4. Google Certification -->
         <article class="cert-card reveal">
           <div>
             <div class="cert-badge-logo" title="Google Cloud">
               <svg class="cert-brand-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
-                <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
-                <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z" fill="#FBBC05"/>
-                <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" fill="#EA4335"/>
+                <path
+                  d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"
+                  fill="#4285F4" />
+                <path
+                  d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"
+                  fill="#34A853" />
+                <path
+                  d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z"
+                  fill="#FBBC05" />
+                <path
+                  d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z"
+                  fill="#EA4335" />
               </svg>
             </div>
-            <small>Google Cloud</small>
-            <h3>Google – Introduction to Generative AI Studio</h3>
+            <small>Google Cloud · Simplilearn</small>
+            <h3>Introduction to Generative AI Studio</h3>
           </div>
-          <a href="#" target="_blank" rel="noreferrer" class="cert-verify-link" id="certLinkGoogle">Verify Credential ↗</a>
+          <a href="assets/google-genai-certificate.jpg" target="_blank" rel="noreferrer" class="cert-verify-link" id="certLinkGoogle">Verify Credential ↗</a>
         </article>
       </div>
     </section>
 
-    <!-- CONTACT SECTION -->
+    <!-- COLLABORATE / CONNECT SECTION -->
     <section id="contact" class="section">
-      <div class="section-head reveal"><span>05</span><h3>Get In Touch</h3></div>
-      <div class="contact-grid">
-        <div class="contact-copy reveal">
+      <div class="section-head reveal"><span>06</span>
+        <h3>Get In Touch</h3>
+      </div>
+      <div class="contact-card-banner reveal">
+        <div class="contact-banner-copy">
+          <span class="exp-role-badge">COLLABORATE & CONNECT</span>
           <h2>Let’s connect and <em>collaborate</em>.</h2>
-          <p>Open to data analytics internships, software engineering roles, and discussions. Reach out directly:</p>
-          
-          <div class="contact-quick-list">
-            <a href="mailto:kshirsagarsoham95@gmail.com" class="contact-item">
-              <div class="contact-item-left">
-                <div class="contact-item-icon">✉️</div>
-                <div>
-                  <small>EMAIL</small>
-                  <b>kshirsagarsoham95@gmail.com</b>
-                </div>
-              </div>
-              <span class="copy-badge">Send Mail ↗</span>
-            </a>
-
-            <a href="https://linkedin.com/in/soham-kshirsagar" target="_blank" rel="noreferrer" class="contact-item">
-              <div class="contact-item-left">
-                <div class="contact-item-icon">💼</div>
-                <div>
-                  <small>LINKEDIN</small>
-                  <b>linkedin.com/in/soham-kshirsagar</b>
-                </div>
-              </div>
-              <span class="copy-badge">Connect ↗</span>
-            </a>
-
-            <a href="https://github.com/kshirsagarsoham95-hub" target="_blank" rel="noreferrer" class="contact-item">
-              <div class="contact-item-left">
-                <div class="contact-item-icon">🐙</div>
-                <div>
-                  <small>GITHUB</small>
-                  <b>github.com/kshirsagarsoham95-hub</b>
-                </div>
-              </div>
-              <span class="copy-badge">Explore ↗</span>
-            </a>
-          </div>
+          <p>Open to data engineering & analytics opportunities, technical discussions, and impactful collaborations. Feel free to reach out directly via Email or LinkedIn:</p>
         </div>
 
-        <form class="contact-form reveal" onsubmit="handleContact(event)">
-          <label>
-            Your Name
-            <input required type="text" id="contactName" placeholder="Your name">
-          </label>
-          <label>
-            Your Email
-            <input required type="email" id="contactEmail" placeholder="you@company.com">
-          </label>
-          <label>
-            Message
-            <textarea required id="contactMessage" rows="5" placeholder="Hi Soham, I'd like to discuss an opportunity..."></textarea>
-          </label>
-          <button class="btn btn-primary" type="submit">Send Message <span>↗</span></button>
-        </form>
+        <div class="contact-connect-grid">
+          <a href="mailto:kshirsagarsoham95@gmail.com" class="connect-action-card">
+            <div class="connect-card-icon">✉️</div>
+            <div class="connect-card-info">
+              <small>GMAIL / EMAIL</small>
+              <b>kshirsagarsoham95@gmail.com</b>
+            </div>
+            <span class="connect-btn-pill">Send Email ↗</span>
+          </a>
+
+          <a href="https://linkedin.com/in/soham-kshirsagar" target="_blank" rel="noreferrer" class="connect-action-card">
+            <div class="connect-card-icon">💼</div>
+            <div class="connect-card-info">
+              <small>LINKEDIN PROFILE</small>
+              <b>linkedin.com/in/soham-kshirsagar</b>
+            </div>
+            <span class="connect-btn-pill">Connect on LinkedIn ↗</span>
+          </a>
+
+          <a href="https://github.com/kshirsagarsoham95-hub" target="_blank" rel="noreferrer" class="connect-action-card">
+            <div class="connect-card-icon">🐙</div>
+            <div class="connect-card-info">
+              <small>GITHUB REPOSITORIES</small>
+              <b>github.com/kshirsagarsoham95-hub</b>
+            </div>
+            <span class="connect-btn-pill">View Code Repos ↗</span>
+          </a>
+        </div>
       </div>
     </section>
   </main>
 
   <footer>
-    <div><b>SK</b> · Soham Kshirsagar — Pune, Maharashtra</div>
-    <div>© <span id="year"></span> All rights reserved.</div>
+    <div class="footer-left">
+      <b>Soham Kshirsagar</b> · Pune, Maharashtra
+      <span class="footer-sub">B.Tech Computer Engineering · AISSMS IOIT, Pune</span>
+    </div>
+    <div class="footer-links">
+      <a href="mailto:kshirsagarsoham95@gmail.com" class="footer-link">
+        <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M0 3v18h24v-18h-24zm21.518 2l-9.518 7.713-9.518-7.713h19.036zm-19.518 14v-11.817l9.214 7.467c.228.185.509.28.79.28.281 0 .562-.095.79-.28l9.204-7.459v11.809h-20z"/></svg>
+        Gmail
+      </a>
+      <a href="https://linkedin.com/in/soham-kshirsagar" target="_blank" rel="noreferrer" class="footer-link">
+        <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+        LinkedIn
+      </a>
+    </div>
+    <div class="footer-right">© <span id="year"></span> All rights reserved.</div>
   </footer>
 
   <script src="script.js"></script>
 </body>
+
 </html>
